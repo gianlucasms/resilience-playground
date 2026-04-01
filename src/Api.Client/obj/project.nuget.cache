@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "TVNoJQOiqik=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Nitro\\source\\repos\\resilient-playground\\src\\Api.Client\\Api.Client.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.ambientmetadata.application\\9.10.0\\microsoft.extensions.ambientmetadata.application.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.compliance.abstractions\\9.10.0\\microsoft.extensions.compliance.abstractions.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.dependencyinjection.autoactivation\\9.10.0\\microsoft.extensions.dependencyinjection.autoactivation.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.diagnostics.exceptionsummarization\\9.10.0\\microsoft.extensions.diagnostics.exceptionsummarization.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.http.diagnostics\\9.10.0\\microsoft.extensions.http.diagnostics.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.http.resilience\\9.10.0\\microsoft.extensions.http.resilience.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.resilience\\9.10.0\\microsoft.extensions.resilience.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.telemetry\\9.10.0\\microsoft.extensions.telemetry.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\microsoft.extensions.telemetry.abstractions\\9.10.0\\microsoft.extensions.telemetry.abstractions.9.10.0.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\polly.core\\8.4.2\\polly.core.8.4.2.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\polly.extensions\\8.4.2\\polly.extensions.8.4.2.nupkg.sha512",
+    "C:\\Users\\Nitro\\.nuget\\packages\\polly.ratelimiting\\8.4.2\\polly.ratelimiting.8.4.2.nupkg.sha512"
+  ],
+  "logs": []
+}
